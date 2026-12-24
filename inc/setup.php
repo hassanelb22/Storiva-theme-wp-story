@@ -141,3 +141,17 @@ add_action( 'init', function () {
 		wp_update_post( array( 'ID' => $id, 'post_content' => wp_slash( $p->post_content . "\n" . sf_page_link( $lib, 'My Library' ) ) ) );
 	}
 }, 30 );
+
+
+/* Deleting a story category also removes its link from the main menu. */
+add_action( 'delete_story_category', function ( $term_id ) {
+	$id   = (int) get_option( 'sf_nav_main' );
+	$post = $id ? get_post( $id ) : null;
+	if ( ! $post ) {
+		return;
+	}
+	$clean = preg_replace( '/<!-- wp:navigation-link \{[^\n]*"type":"story_category","id":' . (int) $term_id . ',[^\n]*\/-->\n?/', '', $post->post_content );
+	if ( $clean !== $post->post_content ) {
+		wp_update_post( array( 'ID' => $id, 'post_content' => $clean ) );
+	}
+} );

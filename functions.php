@@ -10,6 +10,8 @@ define( 'SF_VERSION', '1.1.0' );
 
 require_once get_theme_file_path( 'inc/options.php' );
 require_once get_theme_file_path( 'inc/setup.php' );
+require_once get_theme_file_path( 'inc/demo-import.php' );
+require_once get_theme_file_path( 'inc/setup-wizard.php' );
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'editor-styles' );

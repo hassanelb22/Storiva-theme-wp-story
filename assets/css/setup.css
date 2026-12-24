@@ -1,0 +1,29 @@
+/* Storiva setup page + popup */
+.sf-setup{max-width:860px}
+.sf-lead{font-size:15px;color:#50575e;margin-bottom:20px}
+.sf-step{display:flex;gap:18px;background:#fff;border:1px solid #dcdcde;border-radius:14px;padding:20px 22px;margin:0 0 14px}
+.sf-step.is-done{border-color:#86efac;background:#f0fdf4}
+.sf-step.is-locked{opacity:.55}
+.sf-step.is-locked button{pointer-events:none}
+.sf-num{flex:none;width:36px;height:36px;border-radius:50%;background:#2563eb;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.sf-step.is-done .sf-num{background:#16a34a}
+.sf-body h2{margin:0 0 6px;font-size:18px}
+.sf-body p{margin:6px 0}
+.sf-status{font-weight:600}
+.sf-msg{min-height:1.2em;color:#2563eb;font-weight:600}
+.sf-msg.is-err{color:#b32d2e}
+.sf-next{margin-top:24px}
+.sf-next .button{margin:0 8px 8px 0}
+@media (max-width:600px){.sf-step{padding:16px;gap:12px}.sf-next .button{display:block;margin-right:0;text-align:center}}
+
+.sf-modal{position:fixed;inset:0;z-index:100000;background:rgba(2,6,23,.6);display:flex;align-items:center;justify-content:center;padding:16px}
+.sf-modal[hidden]{display:none}
+.sf-modal-card{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:28px 28px 24px;box-shadow:0 30px 80px rgba(0,0,0,.4);text-align:center}
+.sf-modal-badge{display:inline-block;background:#eff4ff;color:#2563eb;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+.sf-modal-card h2{margin:0 0 10px;font-size:22px;line-height:1.25}
+.sf-modal-text{font-size:14px;color:#50575e;line-height:1.55;margin:0 0 12px}
+.sf-modal-msg{min-height:1.3em;font-weight:600;color:#2563eb;margin:8px 0}
+.sf-modal-msg.is-err{color:#b32d2e}
+.sf-modal-actions{display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.sf-modal-actions .button-hero{width:100%}
+.sf-busy{position:relative;pointer-events:none;opacity:.75}
