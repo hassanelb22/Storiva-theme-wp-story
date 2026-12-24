@@ -1,0 +1,12 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "storyflow/term-list",
+	"title": "Story categories list",
+	"category": "widgets",
+	"icon": "category",
+	"description": "A clean list of your story categories. New categories appear by themselves.",
+	"attributes": { "limit": { "type": "number", "default": 8 }, "hideEmpty": { "type": "boolean", "default": false } },
+	"supports": { "html": false, "autoRegister": true, "typography": { "fontSize": true } },
+	"render": "file:./render.php"
+}

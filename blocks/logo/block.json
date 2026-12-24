@@ -1,0 +1,12 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "storyflow/logo",
+	"title": "Site logo (image)",
+	"category": "theme",
+	"icon": "format-image",
+	"description": "Your logo image with separate light and dark versions and a size for desktop, tablet and phone. Set it in Appearance → Story Theme.",
+	"attributes": { "place": { "type": "string", "default": "header" } },
+	"supports": { "html": false, "autoRegister": true, "align": false },
+	"render": "file:./render.php"
+}

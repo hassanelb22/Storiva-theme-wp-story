@@ -1,0 +1,12 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "storyflow/copyright",
+	"title": "Copyright line",
+	"category": "widgets",
+	"icon": "editor-code",
+	"description": "© current year, site name and your own text. The year updates by itself.",
+	"attributes": { "text": { "type": "string", "default": "All rights reserved." } },
+	"supports": { "html": false, "autoRegister": true, "align": true, "color": { "text": true, "link": true }, "typography": { "fontSize": true } },
+	"render": "file:./render.php"
+}

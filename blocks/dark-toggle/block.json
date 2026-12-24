@@ -1,0 +1,11 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "storyflow/dark-toggle",
+	"title": "Dark mode toggle",
+	"category": "widgets",
+	"icon": "lightbulb",
+	"description": "A button that switches the site between light and dark mode.",
+	"supports": { "html": false, "autoRegister": true, "align": true },
+	"render": "file:./render.php"
+}
