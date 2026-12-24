@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 const SF_PLUGIN_FILE    = 'ai-story-engine/ai-story-engine.php';
-const SF_PLUGIN_VERSION = '1.1.0'; // version of the plugin zip shipped in /bundled
+const SF_PLUGIN_VERSION = '1.2.0'; // version of the plugin zip shipped in /bundled
 const SF_PLUGIN_ZIP     = 'bundled/storiva-story-engine.zip';
 
 function sf_plugin_state() {
@@ -192,6 +192,8 @@ function sf_setup_page() {
 				<button type="button" class="button<?php echo $pages ? '' : ' button-primary'; ?>" data-sf="pages"><?php echo $pages ? 'Run again (adds only what is missing)' : 'Create pages & menus'; ?></button>
 			</div>
 		</div>
+
+		<?php if ( function_exists( 'sf_updates_panel' ) ) { sf_updates_panel(); } ?>
 
 		<div class="sf-next">
 			<h2>Next</h2>

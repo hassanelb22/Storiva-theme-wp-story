@@ -6,12 +6,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SF_VERSION', '1.1.0' );
+define( 'SF_VERSION', wp_get_theme( get_template() )->get( 'Version' ) ?: '1.1.0' ); // single source of truth: Version in style.css
 
 require_once get_theme_file_path( 'inc/options.php' );
 require_once get_theme_file_path( 'inc/setup.php' );
 require_once get_theme_file_path( 'inc/demo-import.php' );
 require_once get_theme_file_path( 'inc/setup-wizard.php' );
+require_once get_theme_file_path( 'inc/plugin-sync.php' );
+require_once get_theme_file_path( 'inc/updater.php' );
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'editor-styles' );
