@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 const SF_PLUGIN_FILE    = 'ai-story-engine/ai-story-engine.php';
-const SF_PLUGIN_VERSION = '1.2.2'; // version of the plugin zip shipped in /bundled
+const SF_PLUGIN_VERSION = '1.2.3'; // version of the plugin zip shipped in /bundled
 const SF_PLUGIN_ZIP     = 'bundled/storiva-story-engine.zip';
 
 function sf_plugin_state() {

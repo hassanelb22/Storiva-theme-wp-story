@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.3 (plugin 1.2.3)
+- Theme and plugin author shown as Hassan El Ballary in Appearance → Themes and Plugins.
+
 ## 1.1.2 (plugin 1.2.2)
 - Credit line in the wp-admin footer: made with love by Hassan El Ballary (the WordPress thank-you text is kept).
 
