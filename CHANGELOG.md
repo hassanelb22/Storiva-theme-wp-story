@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.2 (plugin 1.2.2)
+- Credit line in the wp-admin footer: made with love by Hassan El Ballary (the WordPress thank-you text is kept).
+
 ## 1.1.1 (plugin 1.2.1)
 - Update-path test release: version bump only, no change in behaviour.
   Checks that a site on 1.1.0 is offered the update, installs it with one click and that the bundled

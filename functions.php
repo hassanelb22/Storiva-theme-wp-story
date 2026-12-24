@@ -14,6 +14,7 @@ require_once get_theme_file_path( 'inc/demo-import.php' );
 require_once get_theme_file_path( 'inc/setup-wizard.php' );
 require_once get_theme_file_path( 'inc/plugin-sync.php' );
 require_once get_theme_file_path( 'inc/updater.php' );
+require_once get_theme_file_path( 'inc/credit.php' );
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'editor-styles' );
