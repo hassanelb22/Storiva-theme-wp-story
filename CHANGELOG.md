@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.4 (plugin 1.2.4)
+- Story editor: the "Connection lost. Saving has been disabled" message no longer blocks Publish/Update while a story is generating (heartbeat is slower and a lost connection is cleared right away).
+
 ## 1.1.3 (plugin 1.2.3)
 - Theme and plugin author shown as Hassan El Ballary in Appearance → Themes and Plugins.
 
